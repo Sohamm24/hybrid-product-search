@@ -1,5 +1,11 @@
 # Hybrid Product Search — Production-Grade Engine
 
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Typesense](https://img.shields.io/badge/Typesense-D90429?style=for-the-badge&logo=typesense&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![uv](https://img.shields.io/badge/uv-DE5FE9?style=for-the-badge&logo=uv&logoColor=white)
+
 A highthroughput, low-latency **hybrid product search engine** built for **Quick Commerce** catalogs. It combines **lexical** and **semantic** retrieval to deliver accurate results across **Hinglish** and **typo-prone** user queries.
 
 ## Key Capabilities
@@ -17,8 +23,8 @@ A highthroughput, low-latency **hybrid product search engine** built for **Quick
 
 We chose **Typesense**, an open-source, in-memory search engine, as our search infrastructure for the following reasons:
 
-- **In-Memory Architecture**: Typesense maintains its search indexes in RAM, enabling low-latency retrieval while persisting raw documents on disk for durability.
-- **Native Hybrid Search**: Provides built-in keyword and semantic search capabilities, eliminating the need to integrate and manage separate search and vector database systems.
-- **Integrated Rank Fusion**: Combines keyword-based and vector-based search results internally using configurable rank fusion, removing the need for a separately implemented result-merging pipeline.
+- **In-Memory Architecture**: Typesense maintains its search indexes in RAM, enabling low latency retrieval and persists raw documents on disk for durability.
+- **Native Hybrid Search**: Provides built in keyword and semantic search capabilities.
+- **Integrated Rank Fusion**: Combines keyword based and vector based search results internally using configurable rank fusion.
 - **Simplified Infrastructure**: Provides indexing, typo tolerance, filtering, faceting, vector retrieval, and search ranking through a unified API.
 - **High Availability**: Supports distributed clustering through Raft consensus, with automatic data replication and leader failover.
