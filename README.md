@@ -17,7 +17,7 @@ A highthroughput, low-latency **hybrid product search engine** built for **Quick
 
 ## Understanding Hybrid search
 
-![Understanding Hybrid Search](documentation/assets/hybrid-search.png)
+![Understanding Hybrid Search](documentation/documentation-assets/hybrid-search.png)
 
 ## Architecture Overview
 
