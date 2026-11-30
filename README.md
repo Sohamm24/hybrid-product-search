@@ -1,10 +1,14 @@
-# Hybrid Product Search — Production-Grade Engine
+<div align="center">
 
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Typesense](https://img.shields.io/badge/Typesense-D90429?style=for-the-badge&logo=typesense&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![uv](https://img.shields.io/badge/uv-DE5FE9?style=for-the-badge&logo=uv&logoColor=white)
+
+# Hybrid Product Search — Production-Grade Engine
+
+</div>
 
 A highthroughput, low-latency **hybrid product search engine** built for **Quick Commerce** catalogs. It combines **lexical** and **semantic** retrieval to deliver accurate results across **Hinglish** and **typo-prone** user queries.
 
