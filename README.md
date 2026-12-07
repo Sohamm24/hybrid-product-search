@@ -56,7 +56,7 @@ We chose **Typesense**, an open-source, in-memory search engine, as our search i
 
 ### Hybrid Search & Query Pipeline
 
-![Typesense Hybrid Search](documentation/documentation-assets/Typesense%20Hyrbid%20Search.png)
+![Typesense Hybrid Search](documentation/documentation-assets/Typesense%20Hybrid%20Search.png)
 
 - **Collections & Documents**: A **Collection** defines the product catalog schema (searchable fields, facetable attributes, numeric fields, and auto-embedding configuration). Each **Document** represents a single product SKU indexed into that collection.
 - **Query & Rank Fusion**: At query time, Typesense executes **lexical search** (via ART) and **semantic vector search** (via HNSW) in parallel, then merges both result sets using **Rank Fusion** (configurable weighted scoring) to return a unified, relevance-ranked product list.
