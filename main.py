@@ -1,3 +1,4 @@
+from app.infrastructure.typsense.client import create_typesnese_client
 import logging
 import app.config.logging 
 from app.router.router import api_router
@@ -12,6 +13,9 @@ logger = logging.getLogger(__name__)
 @asynccontextmanager
 async def lifespan(app: FastAPI):
      # startup operations - opening connections and services
+     async with create_typesnese_client() as client:
+        app.state.typesense = client
+        
      logger.info("SERVER STARTING")
 
      # application starrs running forever 
