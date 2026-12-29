@@ -29,8 +29,6 @@ A highthroughput, low-latency **hybrid product search engine** built for **Quick
 We use **FastAPI** as the API layer for the following reasons:
 
 - **Async I/O & High Concurrency**: Built on Starlette and ASGI, enabling non-blocking request handling for high-throughput search traffic.
-- **Type-Safe Validation**: Uses Pydantic for strict request/response schema validation and configuration management.
-- **Developer Experience**: Provides automatic OpenAPI/Swagger documentation (`/docs`) and minimal boilerplate.
 
 ### Typesense as Search Engine
 
@@ -41,5 +39,11 @@ We chose **Typesense**, an open-source, in-memory search engine, as our search i
 - **Integrated Rank Fusion**: Combines keyword based and vector based search results internally using configurable rank fusion.
 - **Simplified Infrastructure**: Provides indexing, typo tolerance, filtering, faceting, vector retrieval, and search ranking through a unified API.
 - **High Availability**: Supports distributed clustering through Raft consensus, with automatic data replication and leader failover.
+
+### Architecture Diagram
+
+![Architecture Diagram](documentation/documentation-assets/architecture.png)
+
+
 
 

@@ -11,7 +11,7 @@
 
 ### Write Pipeline
 
-![Typesense Write Pipeline](documentation/documentation-assets/Typesense%20Write%20Pipeline.png)
+![Typesense Write Pipeline](documentation-assets/Typesense%20Write%20Pipeline.png)
 
 - **Embedding Model**: Configured with Typesense's built-in **`ts/all-MiniLM-L12-v2`** model — a lightweight, general-purpose sentence-transformer that generates 384-dimensional dense vector embeddings directly inside Typesense without requiring an external embedding service.
 - **Core In-Memory Index Structures**:
@@ -22,7 +22,7 @@
 
 ### Hybrid Search & Query Pipeline
 
-![Typesense Hybrid Search](documentation/documentation-assets/Typesense%20Hybrid%20Search.png)
+![Typesense Hybrid Search](documentation-assets/Typesense%20Hybrid%20Search.png)
 
 - **Collections & Documents**: A **Collection** defines the product catalog schema (searchable fields, facetable attributes, numeric fields, and auto-embedding configuration). Each **Document** represents a single product SKU indexed into that collection.
 - **Query & Rank Fusion**: At query time, Typesense executes **lexical search** (via ART) and **semantic vector search** (via HNSW) in parallel, then merges both result sets using **Rank Fusion** (configurable weighted scoring) to return a unified, relevance-ranked product list.
