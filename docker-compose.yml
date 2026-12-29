@@ -59,7 +59,19 @@ services:
       redis:
         condition: service_healthy
       typesense:
-        condition: service_started    
+        condition: service_started
+
+  client:
+    build:
+      context: ./client
+      args:
+        VITE_API_URL: http://localhost:8000
+    container_name: app_client
+    restart: unless-stopped
+    ports:
+      - "3000:80"
+    depends_on:
+      - api
 
 volumes:
   postgres_data:

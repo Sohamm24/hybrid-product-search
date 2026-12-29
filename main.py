@@ -1,3 +1,4 @@
+from app.infrastructure.postgress.client import close_db
 from app.infrastructure.typsense.client import create_typesnese_client
 import logging
 import app.config.logging 
@@ -13,16 +14,16 @@ logger = logging.getLogger(__name__)
 @asynccontextmanager
 async def lifespan(app: FastAPI):
      # startup operations - opening connections and services
-     async with create_typesnese_client() as client:
-        app.state.typesense = client
+     app.state.typesense = create_typesnese_client()
         
      logger.info("SERVER STARTING")
 
      # application starrs running forever 
      yield 
-  
+
      # shutdown operations - closing connections and services    
      logger.info("SERVER SHUTTING DOWN")
+     await close_db()
 
 app = FastAPI(
     title=settings.PROJECT_NAME,

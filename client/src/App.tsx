@@ -98,7 +98,7 @@ export function App() {
         {view === 'home' ? (
           <>
             <section className="glass-banner" aria-label="Everything you need">
-              <p className="glass-banner-title">Everything you need</p>
+              <p className="glass-banner-title">Everything you need, All in One Place</p>
               <p className="glass-banner-subtitle">
                 Groceries, daily essentials &amp; more delivered to your door
               </p>
